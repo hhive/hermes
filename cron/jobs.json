@@ -20,15 +20,15 @@
       "schedule_display": "0 9,11 * * 1-5",
       "repeat": {
         "times": null,
-        "completed": 314
+        "completed": 316
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-05-18T15:27:18.790667+08:00",
-      "next_run_at": "2026-12-18T09:00:00+08:00",
-      "last_run_at": "2026-12-17T11:00:35.052241+08:00",
+      "next_run_at": "2026-12-21T09:00:00+08:00",
+      "last_run_at": "2026-12-18T11:00:39.212675+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": "delivery error: Weixin send failed: iLink sendmessage rate limited; cooldown active for 30.0s",
@@ -66,15 +66,15 @@
       "schedule_display": "30 13 * * 1-5",
       "repeat": {
         "times": null,
-        "completed": 156
+        "completed": 157
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-05-19T11:26:35.329990+08:00",
-      "next_run_at": "2026-12-18T13:30:00+08:00",
-      "last_run_at": "2026-12-17T13:30:35.423986+08:00",
+      "next_run_at": "2026-12-21T13:30:00+08:00",
+      "last_run_at": "2026-12-18T13:30:39.712441+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": "delivery error: Weixin send failed: iLink sendmessage rate limited; cooldown active for 30.0s",
@@ -112,15 +112,15 @@
       "schedule_display": "50 14 * * 1-5",
       "repeat": {
         "times": null,
-        "completed": 155
+        "completed": 156
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-05-19T15:02:50.978930+08:00",
-      "next_run_at": "2026-12-18T14:50:00+08:00",
-      "last_run_at": "2026-12-17T14:50:35.705251+08:00",
+      "next_run_at": "2026-12-21T14:50:00+08:00",
+      "last_run_at": "2026-12-18T14:50:39.899504+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": "delivery error: Weixin send failed: iLink sendmessage rate limited; cooldown active for 30.0s",
@@ -158,15 +158,15 @@
       "schedule_display": "30 11 * * 1-5",
       "repeat": {
         "times": null,
-        "completed": 150
+        "completed": 151
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-05-20T14:11:16.017762+08:00",
-      "next_run_at": "2026-12-18T11:30:00+08:00",
-      "last_run_at": "2026-12-17T11:33:59.971750+08:00",
+      "next_run_at": "2026-12-21T11:30:00+08:00",
+      "last_run_at": "2026-12-18T11:34:01.354566+08:00",
       "last_status": "error",
       "last_error": "RuntimeError: Connection error.",
       "last_delivery_error": "delivery error: Weixin send failed: iLink sendmessage rate limited; cooldown active for 30.0s",
@@ -203,15 +203,15 @@
       "schedule_display": "0 17 * * *",
       "repeat": {
         "times": null,
-        "completed": 190
+        "completed": 191
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-10T14:28:22.767005+08:00",
-      "next_run_at": "2026-12-18T17:00:00+08:00",
-      "last_run_at": "2026-12-16T17:00:36.846323+08:00",
+      "next_run_at": "2026-12-19T17:00:00+08:00",
+      "last_run_at": "2026-12-17T17:00:42.318038+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": "delivery error: Weixin send failed: iLink sendmessage rate limited; cooldown active for 30.0s",
@@ -230,5 +230,5 @@
       "profile": null
     }
   ],
-  "updated_at": "2026-12-17T17:00:35.253186+08:00"
+  "updated_at": "2026-12-18T17:00:39.459175+08:00"
 }
